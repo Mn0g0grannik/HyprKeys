@@ -1,0 +1,28 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local runtime state (contains machine-specific paths/process details)
+config.json
+config.json.tmp
+session_snapshot.json
+session_snapshot.json.tmp
+
+# VS Code local state
+.vscode/.ropeproject/
+
+# Build output
+build/
+dist/
+*.spec
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/

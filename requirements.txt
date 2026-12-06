@@ -1,0 +1,5 @@
+customtkinter>=5.2.2,<6
+Pillow>=10.0.0,<13
+keyboard>=0.13.5,<1
+pystray>=0.19.5,<1
+psutil>=5.9.0,<8
